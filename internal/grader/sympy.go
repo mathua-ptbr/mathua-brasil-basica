@@ -315,6 +315,11 @@ func gradeSymPy(expected, answer string) Result {
 		}
 	}
 
+	// Opt-in HTTP bridge (used by Android Chaquopy runtime; unset on desktop/server).
+	if url := os.Getenv("MATHUA_SYMPY_URL"); url != "" {
+		return gradeSymPyHTTP(url, expected, answer)
+	}
+
 	pool := getSympyPool()
 	if pool == nil || pool.path == "" {
 		return Result{Correct: false, Score: 0, Feedback: "Grading service not found", Unavailable: true}
