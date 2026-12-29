@@ -74,8 +74,30 @@ type sympyWorker struct {
 	stdout *bufio.Scanner
 }
 
+func findPythonExe() string {
+	if p := os.Getenv("MATHUA_PYTHON"); p != "" {
+		return p
+	}
+	if runtime.GOOS == "windows" {
+		if exe, err := os.Executable(); err == nil {
+			cand := filepath.Join(filepath.Dir(exe), "python", "python.exe")
+			if _, err := os.Stat(cand); err == nil {
+				return cand
+			}
+		}
+	}
+	if p, err := exec.LookPath("python3"); err == nil {
+		return p
+	}
+	if p, err := exec.LookPath("python"); err == nil {
+		return p
+	}
+	return "python3"
+}
+
 func newSympyWorker(path string) (*sympyWorker, error) {
-	cmd := exec.Command("python3", path)
+	cmd := exec.Command(findPythonExe(), path)
+	hideSubprocessWindow(cmd)
 	stdin, err := cmd.StdinPipe()
 	if err != nil {
 		return nil, fmt.Errorf("pipe error: %w", err)
@@ -302,4 +324,20 @@ func gradeSymPy(expected, answer string) Result {
 	defer cancel()
 
 	return pool.Grade(ctx, expected, answer)
+}
+
+// CloseSymPyPool terminates all idle Python worker subprocesses.
+// Call this during desktop app shutdown so no python.exe lingers.
+func CloseSymPyPool() {
+	if poolInstance == nil {
+		return
+	}
+	for {
+		select {
+		case w := <-poolInstance.idleWorkers:
+			w.close()
+		default:
+			return
+		}
+	}
 }
