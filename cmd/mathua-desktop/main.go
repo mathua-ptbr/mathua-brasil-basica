@@ -191,12 +191,12 @@ func main() {
 	defer shutdown()
 
 	app := application.New(application.Options{
-		Name:        "Mathua Brasil (pt-BR)",
+		Name:        "Mathua Brasil Básica (pt-BR)",
 		Description: "Matemática para Ensino Fundamental, Ensino Médio e ENEM",
 		OnShutdown:  shutdown,
 	})
 	app.Window.NewWithOptions(application.WebviewWindowOptions{
-		Title:              "Mathua Brasil (pt-BR)",
+		Title:              "Mathua Brasil Básica (pt-BR)",
 		Width:              1280,
 		Height:             820,
 		MinWidth:           800,
