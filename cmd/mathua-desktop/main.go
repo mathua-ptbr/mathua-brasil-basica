@@ -36,7 +36,7 @@ func userDataDir() (string, error) {
 			return "", err
 		}
 	}
-	dir := filepath.Join(base, "MathuaPTBR")
+	dir := filepath.Join(base, "MathuaBrasilBasica")
 	if err := os.MkdirAll(dir, 0o755); err != nil {
 		return "", err
 	}
