@@ -6,7 +6,7 @@ O conteúdo cobre desde operações fundamentais, frações e pré-álgebra até
 
 ## O que o aplicativo oferece
 
-- **Lições em português brasileiro:** explicações passo a passo com exemplos resolvidos e recursos visuais interativos.
+- **Aulas em português brasileiro:** explicações passo a passo com exemplos resolvidos e recursos visuais interativos.
 - **Exercícios com verificação automática:** você digita a resposta matemática (números, frações, expressões algébricas) e o sistema verifica a equivalência simbólica, indo além da múltipla escolha.
 - **Mapa de conhecimentos:** visualize como os tópicos se conectam, identifique pré-requisitos e acompanhe o que já foi dominado.
 - **Diagnóstico e plano de estudos:** descubra lacunas na base matemática e receba sugestões do que revisar primeiro.
@@ -35,7 +35,9 @@ Pretende usar o aplicativo em sala de aula ou grupos de estudo? Veja o guia dedi
 
 **[Guia para professores e escolas](PARA_PROFESSORES.md)**
 
-> **Sobre contribuições de código:** o Mathua Brasil Básica é uma edição traduzida e finalizada para uso direto em português, baseada no projeto original [`chuma-beep/mathua`](https://github.com/chuma-beep/mathua). Contribuições de código e novos recursos devem ser enviadas em inglês ao repositório original (e atualizações de lá não aparecem automaticamente aqui).
+## Sobre contribuições de código
+
+O **Mathua Brasil Básica** é uma edição traduzida e finalizada para uso direto em português, baseada no projeto original [`chuma-beep/mathua`](https://github.com/chuma-beep/mathua). Contribuições de código, novos recursos e relatos do projeto original devem ser enviados em inglês ao repositório [`chuma-beep/mathua`](https://github.com/chuma-beep/mathua) (e atualizações de lá não aparecem automaticamente aqui).
 
 ## Licença e atribuições
 
@@ -46,4 +48,4 @@ Consulte [`LICENSE`](LICENSE) e [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.m
 
 ---
 
-Procurando conteúdos de ensino superior? Conheça o projeto irmão [Mathua Brasil](https://github.com/mathua-ptbr/mathua-brasil).
+**Procurando conteúdos de ensino superior?** Conheça o projeto irmão **[Mathua Brasil](https://github.com/mathua-ptbr/mathua-brasil)**.

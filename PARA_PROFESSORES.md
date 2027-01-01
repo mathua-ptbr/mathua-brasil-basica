@@ -41,3 +41,9 @@ Na prática, isso significa que você pode usar o aplicativo livremente em sala 
 ## Sugestões pedagógicas e relatos de problemas
 
 Se você notar alguma terminologia pouco usual no currículo brasileiro, erro em enunciado/gabarito ou dificuldade de instalação no ambiente da escola, abra um relato na aba **[Issues](https://github.com/mathua-ptbr/mathua-brasil-basica/issues)** indicando o sistema operacional usado e o nome do tópico.
+
+## Projeto original e contribuições de código
+
+O **Mathua Brasil Básica** é uma edição traduzida e finalizada para uso direto em português, baseada no projeto original de código aberto [`chuma-beep/mathua`](https://github.com/chuma-beep/mathua) (código-fonte sob licença **MIT**).
+
+Contribuições de código, novos recursos e questões estruturais do software original devem ser enviados em inglês ao repositório [`chuma-beep/mathua`](https://github.com/chuma-beep/mathua) (lembrando que atualizações de lá não aparecem automaticamente aqui). Já erros de tradução, inconsistências em português ou dificuldades de instalação podem ser relatados na aba **[Issues](https://github.com/mathua-ptbr/mathua-brasil-basica/issues)** deste repositório.
