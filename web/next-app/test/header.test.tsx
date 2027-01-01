@@ -181,7 +181,7 @@ describe('Header mobile nav menu', () => {
     // on mobile instead of hiding one level deep.
     expect(labels).toEqual(['Ranking', 'Glossário', 'Contato', 'Entrar', 'Favoritar'])
     const hrefs = items.map(i => (i as HTMLAnchorElement).getAttribute('href'))
-    expect(hrefs).toEqual(['/leaderboard', '/glossary', '/contact', '/login', 'https://github.com/mathua-ptbr/mathua'])
+    expect(hrefs).toEqual(['/leaderboard', '/glossary', '/contact', '/login', 'https://github.com/mathua-ptbr/mathua-brasil-basica'])
     // The invariant behind the exact list: nothing appears twice on one screen.
     for (const href of hrefs) {
       expect(hrefs.filter(h => h === href)).toHaveLength(1)
@@ -313,7 +313,7 @@ describe('Header mobile nav menu', () => {
   it('offers the GitHub star link beside the theme control', () => {
     render(<Header />)
     const link = screen.getByRole('link', { name: 'Favoritar o Mathua Brasil no GitHub' })
-    expect(link).toHaveAttribute('href', 'https://github.com/mathua-ptbr/mathua')
+    expect(link).toHaveAttribute('href', 'https://github.com/mathua-ptbr/mathua-brasil-basica')
     expect(link).toHaveAttribute('target', '_blank')
     expect(link).toHaveAttribute('rel', 'noreferrer')
     expect(within(link).getByText('Favoritar')).toBeInTheDocument()
@@ -333,7 +333,7 @@ describe('Header mobile nav menu', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Abrir menu de navegação' }))
     const menu = screen.getByRole('menu', { name: 'Navegação do site' })
     const link = within(menu).getByRole('menuitem', { name: 'Favoritar o Mathua Brasil no GitHub' })
-    expect(link).toHaveAttribute('href', 'https://github.com/mathua-ptbr/mathua')
+    expect(link).toHaveAttribute('href', 'https://github.com/mathua-ptbr/mathua-brasil-basica')
     expect(link).toHaveAttribute('target', '_blank')
     expect(link).toHaveAttribute('rel', 'noreferrer')
   })

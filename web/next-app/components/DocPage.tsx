@@ -15,7 +15,7 @@ import docs from '../content/docs.generated.json'
 // page and the repo doc are one text. A "Source" link goes back to the file it came from.
 
 const monoFont = "var(--font-jetbrains-mono), 'JetBrains Mono', monospace"
-const REPO_BLOB = 'https://github.com/mathua-ptbr/mathua/blob/main/'
+const REPO_BLOB = 'https://github.com/mathua-ptbr/mathua-brasil-basica/blob/main/'
 
 type DocEntry = {
   title: string

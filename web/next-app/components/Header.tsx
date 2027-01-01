@@ -294,7 +294,7 @@ export default function Header({ links }: HeaderProps) {
           <div className="flex items-center gap-2 sm:gap-3 shrink-0">
             <span className="hidden h-11 items-center gap-2 sm:flex">
               <a
-                href="https://github.com/mathua-ptbr/mathua"
+                href="https://github.com/mathua-ptbr/mathua-brasil-basica"
                 target="_blank"
                 rel="noreferrer"
                 aria-label="Favoritar o Mathua Brasil no GitHub"
@@ -398,7 +398,7 @@ export default function Header({ links }: HeaderProps) {
                         )
                       })}
                       <a
-                        href="https://github.com/mathua-ptbr/mathua"
+                        href="https://github.com/mathua-ptbr/mathua-brasil-basica"
                         role="menuitem"
                         target="_blank"
                         rel="noreferrer"

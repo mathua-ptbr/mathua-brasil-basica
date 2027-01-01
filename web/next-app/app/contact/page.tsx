@@ -78,8 +78,8 @@ export default function ContactPage() {
         <h2 style={h2Style}>Repositório do fork</h2>
         <p style={textStyle}>
           O código e o acompanhamento da tradução em português ficam em{' '}
-          <a href="https://github.com/mathua-ptbr/mathua" target="_blank" rel="noreferrer" style={linkStyle}>
-            github.com/mathua-ptbr/mathua
+          <a href="https://github.com/mathua-ptbr/mathua-brasil-basica" target="_blank" rel="noreferrer" style={linkStyle}>
+            github.com/mathua-ptbr/mathua-brasil-basica
           </a>
           .
         </p>
@@ -113,12 +113,12 @@ export default function ContactPage() {
           Se uma página não carrega, um layout quebra ou um botão não faz nada — e o problema
           pode ser discutido em público — abra uma issue em:{' '}
           <a
-            href="https://github.com/mathua-ptbr/mathua/issues"
+            href="https://github.com/mathua-ptbr/mathua-brasil-basica/issues"
             target="_blank"
             rel="noreferrer"
             style={linkStyle}
           >
-            github.com/mathua-ptbr/mathua/issues
+            github.com/mathua-ptbr/mathua-brasil-basica/issues
           </a>
           . Inclua o endereço da página, o que você fez, o que esperava, o que aconteceu e seu
           navegador ou dispositivo, se souber.

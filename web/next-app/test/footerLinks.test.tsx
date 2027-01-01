@@ -7,7 +7,7 @@ describe('the footer fork and attribution links', () => {
     const { container } = render(<Footer />)
 
     const fork = screen.getByRole('link', { name: 'GitHub (pt-BR)' })
-    expect(fork).toHaveAttribute('href', 'https://github.com/mathua-ptbr/mathua')
+    expect(fork).toHaveAttribute('href', 'https://github.com/mathua-ptbr/mathua-brasil-basica')
     expect(fork).toHaveAttribute('target', '_blank')
     expect(fork).toHaveAttribute('rel', 'noreferrer')
 

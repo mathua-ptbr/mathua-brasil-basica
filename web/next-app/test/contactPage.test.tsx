@@ -33,13 +33,13 @@ describe('the contact page', () => {
   it('points to the pt-BR fork repository and issues only (no upstream support links)', () => {
     const { container } = render(<ContactPage />)
 
-    const repo = screen.getByRole('link', { name: 'github.com/mathua-ptbr/mathua' })
-    expect(repo).toHaveAttribute('href', 'https://github.com/mathua-ptbr/mathua')
+    const repo = screen.getByRole('link', { name: 'github.com/mathua-ptbr/mathua-brasil-basica' })
+    expect(repo).toHaveAttribute('href', 'https://github.com/mathua-ptbr/mathua-brasil-basica')
     expect(repo).toHaveAttribute('target', '_blank')
     expect(repo).toHaveAttribute('rel', 'noreferrer')
 
-    const issues = screen.getByRole('link', { name: /github\.com\/mathua-ptbr\/mathua\/issues/ })
-    expect(issues).toHaveAttribute('href', 'https://github.com/mathua-ptbr/mathua/issues')
+    const issues = screen.getByRole('link', { name: /github\.com\/mathua-ptbr\/mathua-brasil-basica\/issues/ })
+    expect(issues).toHaveAttribute('href', 'https://github.com/mathua-ptbr/mathua-brasil-basica/issues')
 
     expect(container.innerHTML).not.toContain('chuma-beep')
     expect(container.innerHTML).not.toContain('wisdomsglow')
