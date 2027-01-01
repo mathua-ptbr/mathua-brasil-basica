@@ -1,0 +1,39 @@
+name: Relatar problema ou erro
+description: Reporte erros de tradução, problemas em exercícios ou falhas de instalação.
+title: "[Problema] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudar a melhorar o **Mathua Brasil Básica**.
+        Observação: a versão web pública ainda não está disponível; utilize os instaladores para Windows, Android ou Linux.
+  - type: dropdown
+    id: plataforma
+    attributes:
+      label: Plataforma
+      description: Em qual sistema operacional o problema ocorreu?
+      options:
+        - Windows (.exe)
+        - Android (.apk)
+        - Linux (.deb)
+        - Linux (.AppImage)
+        - Servidor local (código-fonte)
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do aplicativo
+      placeholder: "Ex.: v0.1.1"
+  - type: input
+    id: topico
+    attributes:
+      label: Tópico ou página afetada
+      placeholder: "Ex.: Frações — Soma de frações, ou tela Diagnóstico"
+  - type: textarea
+    id: descricao
+    attributes:
+      label: Descrição do problema
+      description: Explique o que você fez, o que esperava ver e o que aconteceu.
+    validations:
+      required: true

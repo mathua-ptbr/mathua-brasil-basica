@@ -40,11 +40,8 @@ const AUTHORED = [
   'internal',
   'cmd',
   'docs',
-  'CONTEXT.md',
-  'AGENTS.md',
   'README.md',
-  'DESIGN.md',
-  'CONTRIBUTING.md',
+  'PARA_PROFESSORES.md',
 ]
 
 /** Extensions we author in. */
@@ -182,8 +179,8 @@ describe('no emoji in authored code', () => {
       'web/next-app/app/profile/page.tsx',
       'web/next-app/components/AttemptList.tsx',
       'internal/concepts/mastery_units.go',
-      'CONTEXT.md',
-      'AGENTS.md',
+      'README.md',
+      'PARA_PROFESSORES.md',
     ]) {
       expect([...visited], `${sentinel} was not scanned`).toContain(sentinel)
     }

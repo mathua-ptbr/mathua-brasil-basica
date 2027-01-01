@@ -29,7 +29,7 @@ const DOC_ROUTES: Record<string, string> = {
   'efficacy.md': '/docs/efficacy',
   'THIRD_PARTY_NOTICES.md': '/licenses',
 }
-const REPO_BLOB = 'https://github.com/mathua-ptbr/mathua/blob/main/'
+const REPO_BLOB = 'https://github.com/mathua-ptbr/mathua-brasil-basica/blob/main/'
 
 // "diagrams/system-design-sm2-mastery-dark.svg" -> "system-design-sm2-mastery"
 function diagramName(src: string): string | null {

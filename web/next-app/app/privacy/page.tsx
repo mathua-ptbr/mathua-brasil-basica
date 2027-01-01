@@ -128,10 +128,10 @@ export default function PrivacyPage() {
           confirmação novamente em vez de presumir que o aceite anterior continua válido. Dúvidas
           sobre este aviso podem ser enviadas no rastreador de issues do fork:{' '}
           <a
-            href="https://github.com/mathua-ptbr/mathua/issues"
+            href="https://github.com/mathua-ptbr/mathua-brasil-basica/issues"
             style={{ color: 'var(--text-primary)', textDecoration: 'underline' }}
           >
-            github.com/mathua-ptbr/mathua
+            github.com/mathua-ptbr/mathua-brasil-basica
           </a>
           .
         </p>

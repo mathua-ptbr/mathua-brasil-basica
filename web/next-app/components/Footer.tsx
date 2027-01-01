@@ -236,7 +236,7 @@ export default function Footer({ className = '' }: FooterProps) {
               <li><Link href="/contact" className={linkClass}>Contato (instância)</Link></li>
               <li>
                 <a
-                  href="https://github.com/mathua-ptbr/mathua"
+                  href="https://github.com/mathua-ptbr/mathua-brasil-basica"
                   target="_blank"
                   rel="noreferrer"
                   className={linkClass}
@@ -266,7 +266,7 @@ export default function Footer({ className = '' }: FooterProps) {
           </p>
           <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-3">
             <a
-              href="https://github.com/mathua-ptbr/mathua"
+              href="https://github.com/mathua-ptbr/mathua-brasil-basica"
               target="_blank"
               rel="noreferrer"
               className="inline-block border border-current px-2.5 py-1 font-mono text-[11px] uppercase tracking-[0.12em] transition-colors hover:bg-white/10"

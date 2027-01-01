@@ -14,7 +14,7 @@ import (
 // The count is fetched server side and held for six hours, so every browser
 // asks this origin instead of GitHub. That also keeps the browser's network
 // surface inside the site, which the static-export e2e checks require.
-var githubStarsEndpoint = "https://api.github.com/repos/mathua-ptbr/mathua"
+var githubStarsEndpoint = "https://api.github.com/repos/mathua-ptbr/mathua-brasil-basica"
 
 const githubStarsTTL = 6 * time.Hour
 
